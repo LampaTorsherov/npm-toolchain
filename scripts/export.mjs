@@ -723,10 +723,8 @@ async function main() {
     );
   }
 
-  const importer = join(ROOT, "scripts", "import.sh");
-
-  copyFileSync(importer, join(STAGE, "import.sh"));
-  copyFileSync(importer, join(STAGE, "import-npm.sh"));
+  copyFileSync(join(ROOT, "scripts", "import.sh"), join(STAGE, "import.sh"));
+  copyFileSync(join(ROOT, "scripts", "import-npm.sh"), join(STAGE, "import-npm.sh"));
   
   const archive = join(
     OUT,
