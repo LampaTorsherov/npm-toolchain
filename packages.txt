@@ -39,7 +39,7 @@ stylelint|latest|
 stylelint-config-standard|latest|
 @biomejs/biome|latest|
 @types/node|major|20,22,24
-@somesass/language-server|latest|
+some-sass-language-server|latest|
 cssmodules-language-server|latest|
 tailwindcss|major|3,4
 intelephense|latest|
