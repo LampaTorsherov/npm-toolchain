@@ -1,4 +1,67 @@
-# Syntax: name|selector|argument
-# exact: exact published version; latest: highest stable; major: comma-separated majors;
-# yearly: highest stable patch for each minor whose publication date is within interval;
-# ts-yearly: same yearly selection for TypeScript; major-latest: highest stable patch for major.
+# Zed npm roots for npm-toolchain, branch zed.
+# name|selector|argument
+# Includes alternative tools and platform-specific optional packages.
+vscode-langservers-extracted|latest|
+@zed-industries/vscode-langservers-extracted|latest|
+bash-language-server|latest|
+yaml-language-server|latest|
+typescript|major|5,6
+typescript-language-server|latest|
+@vtsls/language-server|latest|
+@tailwindcss/language-server|latest|
+@vue/language-server|latest|
+@vue/typescript-plugin|latest|
+svelte-language-server|latest|
+typescript-svelte-plugin|latest|
+@astrojs/language-server|latest|
+@astrojs/ts-plugin|latest|
+@olrtg/emmet-language-server|latest|
+dockerfile-language-server-nodejs|latest|
+@microsoft/compose-language-service|latest|
+@prisma/language-server|major|6,7
+graphql-language-service-cli|latest|
+@graphql-eslint/eslint-plugin|latest|
+pyright|latest|
+@ansible/ansible-language-server|latest|
+vscode-markdown-languageserver|latest|
+prettier|latest|
+prettier-plugin-astro|latest|
+prettier-plugin-svelte|latest|
+prettier-plugin-tailwindcss|latest|
+prettier-plugin-organize-imports|latest|
+prettier-plugin-sql|latest|
+@prettier/plugin-xml|latest|
+@prettier/plugin-php|latest|
+@prettier/plugin-pug|latest|
+eslint|major|8,9,10
+@eslint/js|latest|
+stylelint|latest|
+stylelint-config-standard|latest|
+@biomejs/biome|latest|
+@types/node|major|20,22,24
+@somesass/language-server|latest|
+cssmodules-language-server|latest|
+tailwindcss|major|3,4
+intelephense|latest|
+@elm-tooling/elm-language-server|latest|
+vim-language-server|latest|
+sql-language-server|latest|
+@angular/language-server|latest|
+@angular/language-service|latest|
+@angular/compiler|latest|
+@angular/compiler-cli|latest|
+@angular/core|latest|
+@mdx-js/language-server|latest|
+@mdx-js/typescript-plugin|latest|
+@unocss/language-server|latest|
+@fsouza/prettierd|latest|
+oxlint|latest|
+oxfmt|latest|
+@biomejs/cli-linux-x64|latest|
+@biomejs/cli-linux-x64-musl|latest|
+@biomejs/cli-win32-x64|latest|
+basedpyright|latest|
+purescript-language-server|latest|
+@tailwindcss/oxide-linux-x64-gnu|latest|
+@tailwindcss/oxide-linux-x64-musl|latest|
+@tailwindcss/oxide-win32-x64-msvc|latest|
