@@ -723,12 +723,11 @@ async function main() {
     );
   }
 
-  copyFileSync(
-    join(ROOT, "scripts", "import.sh"),
-    join(STAGE, "import.sh"),
-    join(STAGE, "import-npm.sh")
-  );
+  const importer = join(ROOT, "scripts", "import.sh");
 
+  copyFileSync(importer, join(STAGE, "import.sh"));
+  copyFileSync(importer, join(STAGE, "import-npm.sh"));
+  
   const archive = join(
     OUT,
     "bun-registry-export.tar.gz"
