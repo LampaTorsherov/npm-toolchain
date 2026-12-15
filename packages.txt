@@ -16,7 +16,7 @@
 @angular/elements|exact|22.3.3
 @angular/localize|exact|22.3.3
 @angular/service-worker|exact|22.3.3
-@angular/upgrade|major-latest|22
+@angular/upgrade|major|22
 
 # Angular Language Tooling
 @angular/language-service|exact|22.3.3
@@ -42,11 +42,11 @@
 # Angular Material and CDK
 @angular/aria|exact|22.3.3
 @angular/cdk|exact|22.3.3
-@angular/cdk-experimental|major-latest|22
+@angular/cdk-experimental|major|22
 @angular/material|exact|22.3.3
 @angular/material-experimental|exact|22.3.3
 @angular/material-date-fns-adapter|exact|22.3.3
-@angular/material-luxon-adapter|major-latest|22
+@angular/material-luxon-adapter|major|22
 @angular/material-moment-adapter|exact|22.3.3
 
 # Angular Additional Components
@@ -59,20 +59,20 @@ ng-packagr|exact|22.3.0
 # TypeScript and Runtime
 typescript|exact|6.0.3
 rxjs|exact|7.8.2
-tslib|major-latest|2
+tslib|major|2
 zone.js|exact|0.16.4
 
 # Material Date Adapter Dependencies
-date-fns|major-latest|4
-luxon|major-latest|3
-moment|major-latest|2
-@types/luxon|major-latest|3
+date-fns|major|4
+luxon|major|3
+moment|major|2
+@types/luxon|major|3
 
 # Testing
-vitest|major-latest|4
-@vitest/ui|major-latest|4
-@vitest/coverage-v8|major-latest|4
-@vitest/browser|major-latest|4
-@vitest/browser-playwright|major-latest|4
-jsdom|major-latest|28
-playwright|major-latest|1
+vitest|major|4
+@vitest/ui|major|4
+@vitest/coverage-v8|major|4
+@vitest/browser|major|4
+@vitest/browser-playwright|major|4
+jsdom|major|28
+playwright|major|1
