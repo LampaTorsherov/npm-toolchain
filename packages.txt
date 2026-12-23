@@ -1,4 +1,6 @@
 # Syntax: name|selector|argument
-# exact: exact published version; latest: highest stable; major: comma-separated majors;
-# yearly: highest stable patch for each minor whose publication date is within interval;
-# ts-yearly: same yearly selection for TypeScript; major-latest: highest stable patch for major.
+pdfjs-dist|exact|6.5.438
+typescript|exact|7.1.2
+esbuild|exact|0.28.2
+terser|exact|5.51.4
+html-minifier-terser|exact|7.2.0
