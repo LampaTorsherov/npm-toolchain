@@ -2,3 +2,8 @@
 # exact: exact published version; latest: highest stable; major: comma-separated majors;
 # yearly: highest stable patch for each minor whose publication date is within interval;
 # ts-yearly: same yearly selection for TypeScript; major-latest: highest stable patch for major.
+@sentry/browser|exact|11.29.0
+@sentry/angular|exact|11.29.0
+@sentry/cli|exact|3.8.4
+@sentry/cli-linux-x64|exact|3.8.4
+@sentry/cli-win32-x64|exact|3.8.4
